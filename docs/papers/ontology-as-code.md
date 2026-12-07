@@ -2,11 +2,11 @@
 
 > This manuscript is a source draft for review. It is not a claim of external publication.
 >
-> Positioning changed on 2026-12-08: Kotoba S-form is now the authored Ontology
-> as Code language, OSDK `.mts` is a typed lowering target, and `.mith` is the
-> S-form profile whose ontology is constrained by the DoDAF 2.02 (DM2)
-> vocabulary. See the [README](../../README.md#ontology-as-code). This draft still
-> argues the earlier `.mts`-authored arrangement and has not been revised.
+> Added on 2026-12-08: `.mts` stays the authored source. The `.mith`
+> projection's ontology is now constrained by the DoDAF 2.02 (DM2) vocabulary,
+> and Kotoba S-form is the formally checkable form the ontology is checked in.
+> See the [README](../../README.md#ontology-as-code). This draft predates that
+> and has not been revised.
 
 ## Abstract and research question
 

@@ -18,19 +18,20 @@ at the site root and of the Dataset specification at `/dataset/` is prepared in
 [cutover runbook](../operations/lang-mithril-fund-cutover.md). The host is not
 live until that checklist runs and its read-back checks pass.
 
-## Kotoba S-form and the `.mith` profile
+## `.mts`, Kotoba S-form and `.mith`
 
-Kotoba S-form is the authored Ontology as Code language: a canonical, typed
-S-expression surface designed so that what it states can be formally checked.
-Checking today means typed module checking with closed refusals, closed
-vocabulary and shape admission, and reproducible content identities (graph
-digests for data, Definition CIDs for code). Proof coverage is only what Kotoba
-and Amu state for themselves. OSDK `.mts` is a typed lowering target, not the
-source.
+`.mts` (Palantir OSDK ontology-as-code) is the authored source. Kotoba S-form
+is the Ontology as Code form the ontology is checked and executed in: a
+canonical, typed S-expression surface designed so that what it states can be
+formally checked. Checking today means typed module checking with closed
+refusals, closed vocabulary and shape admission, and reproducible content
+identities (graph digests for data, Definition CIDs for code). Proof coverage
+is only what Kotoba and Amu state for themselves.
 
-`.mith` (alias `.mithril`) is the S-form profile whose ontology is constrained
-by the DoDAF 2.02 vocabulary. Its classes and properties must be DM2 2.02 terms
-from [mithril-lang/ontology](https://github.com/mithril-lang/ontology) or
+`.mith` (alias `.mithril`) is the generated interoperability projection, and
+its ontology is constrained by the DoDAF 2.02 vocabulary. Its classes and
+properties must be DM2 2.02 terms from
+[mithril-lang/ontology](https://github.com/mithril-lang/ontology) or
 specializations of them through `rdfs:subClassOf` / `rdfs:subPropertyOf`, and
 its associations keep or narrow DM2's place types (place1Type as domain,
 place2Type as range). The compiler does not enforce this constraint yet

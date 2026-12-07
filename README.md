@@ -31,20 +31,20 @@ not name Tolkien's work or imply compatibility with another Mithril project.
 
 ## Ontology as Code
 
-Mithril's authored source language is **Kotoba S-form**: an Ontology as Code
-language with a canonical, typed S-expression surface, designed so that what it
-states can be formally checked. The checks that exist today are explicit: typed
-module checking with closed refusals, closed vocabulary and shape admission,
-and content identities (canonical RDF Dataset digests for data, Definition CIDs
-for code) that let anyone re-check a result. Machine-checked proofs cover only
-what Kotoba and Amu say they cover, such as Amu's limited Lean 4 proofs, whose
-correspondence to the real transforms is qualified separately. This README makes
-no wider proof claim. OSDK `.mts` is a typed lowering target of S-form
-(KOTOBA-1034), not the authored source.
+Mithril is an Ontology as Code language. The authored source is `.mts`
+(Palantir OSDK ontology-as-code). The ontology is checked and executed as
+**Kotoba S-form**: typed, canonical, Kotoba-shaped S-expressions, designed so
+that what the ontology states can be formally checked. The checks that exist
+today are explicit: typed module checking with closed refusals, closed
+vocabulary and shape admission, and content identities (canonical RDF Dataset
+digests for data, Definition CIDs for code) that let anyone re-check a result.
+Machine-checked proofs cover only what Kotoba and Amu say they cover, such as
+Amu's limited Lean 4 proofs, whose correspondence to the real transforms is
+qualified separately. This README makes no wider proof claim.
 
-**`.mith`** is the Kotoba S-form profile whose ontology is constrained by the
-DoDAF 2.02 vocabulary. A `.mith` ontology may declare and use only DoDAF Meta
-Model (DM2) 2.02 terms, as published in
+**`.mith`** is the generated interoperability projection, and its ontology is
+constrained by the DoDAF 2.02 vocabulary. A `.mith` ontology may declare and use
+only DoDAF Meta Model (DM2) 2.02 terms, as published in
 [mithril-lang/ontology](https://github.com/mithril-lang/ontology)
 (`https://mithril.fund/ontology/dm2/2.02#…`), and classes and properties that
 specialize them through `rdfs:subClassOf` / `rdfs:subPropertyOf`. Its
