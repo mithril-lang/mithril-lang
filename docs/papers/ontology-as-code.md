@@ -1,6 +1,12 @@
 # Ontology as Code: Executable Ontology as a Language Design Discipline
 
 > This manuscript is a source draft for review. It is not a claim of external publication.
+>
+> Added on 2026-12-08: `.mts` stays the authored source. The `.mith`
+> projection's ontology is now constrained by the DoDAF 2.02 (DM2) vocabulary,
+> and Kotoba S-form is the formally checkable form the ontology is checked in.
+> See the [README](../../README.md#ontology-as-code). This draft predates that
+> and has not been revised.
 
 ## Abstract and research question
 
