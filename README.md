@@ -147,6 +147,37 @@ SHACL shape document. The edge SHACL adapter names its supported
 unknown constraint. Each step hashes its actual input and output; a violation
 throws a named refusal and cannot appear as an executed step.
 
+### Ontologies in this repository
+
+The checked ontologies live in [`ontology/`](ontology/) as `.mith` documents:
+most use the `mithril/ontology` Form with `owl/*` and `shacl/*` nodes;
+`app-agent-v1` and `bot-agent-v1` are JSON-LD `owl:Ontology` documents.
+`compile-ontology` (see [Run](#run)) compiles one of them; the consumer column
+names the code or test that loads each.
+
+| Ontology | Declares | Consumer |
+| --- | --- | --- |
+| [`semantic-core-v1`](ontology/semantic-core-v1.mith) | `SemanticState`, `SemanticAction`, `AssertAction` | `test/mithril/form_test.cljc` |
+| [`language-v1`](ontology/language-v1.mith) | language `Kernel`, `Entrypoint` and `KernelShape` | `src/mithril/language.cljc` |
+| [`app-agent-v1`](ontology/app-agent-v1.mith) | `AppAgentApplication`, dashboard/report/directory templates, `StaticDeployment` | `test/mithril/compiler_test.cljc` |
+| [`bot-agent-v1`](ontology/bot-agent-v1.mith) | `BotProfile`, `BotTask`, `BotAction` (`CodingAction`, `ToolAction`) | `test/fixtures/digest-baseline.edn` only |
+| [`bpmn-agent-v1`](ontology/bpmn-agent-v1.mith) | `GovernedProcess`, `GovernedServiceTask`, `DecisionGateway` over BPMN classes, `actionBinding` | `test/mithril/bot_test.cljc` |
+| [`bot-checkpoint-v1`](ontology/bot-checkpoint-v1.mith) | `AgentState`, `BotCheckpoint` and its shape | `src/mithril/checkpoint.cljc` |
+| [`bot-domain-v1`](ontology/bot-domain-v1.mith) | `Activity`, `Run`, `EffectEvent`, `Receipt`, `AwaitingEffect`, `Action`, `Fact` | `src/mithril/domain_rdf.cljc` |
+| [`state-graph-v1`](ontology/state-graph-v1.mith) | `StateNode` and its map/list/set/keyword/scalar node subclasses, `RootState` | `src/mithril/state_ontology.cljc` |
+| [`edit-proposal-v1`](ontology/edit-proposal-v1.mith) | `EditProposal` (`path`, `old`, …) | `test/mithril/typed_proposer_test.cljc` |
+| [`growth-decision-v1`](ontology/growth-decision-v1.mith) | `SemanticDecision`, `GrowthDecision` and its shape | `src/mithril/growth_semantic.cljc` |
+| [`jev-decision-v2`](ontology/jev-decision-v2.mith) | `SemanticDecision`, `JevDecision` and its shape | `src/mithril/decision_semantic.cljc` |
+| [`codegraph-v1`](ontology/codegraph-v1.mith) | `File`, `Definition` (`Function`, `Macro`, `Test`, `Document`, `Section`, `Entity`), `Edge` | `src/mithril/codegraph_contract.cljc` |
+| [`twin-v1`](ontology/twin-v1.mith) | twin document, device, software, log and diagram classes (`https://mithril.fund/lib/twin/v1#`) | `test/mithril/twin_test.cljc` |
+| [`world-v1`](ontology/world-v1.mith) | Twin World: jurisdictions, government bodies, legal entities and public-role persons; time-bounded, sourced `Fact`s | `test/mithril/world_test.cljc` |
+| [`sd-v1`](ontology/sd-v1.mith) | system dynamics `Program`, `Run`, `Stock`, `Rate`, `Auxiliary` | `bin/mithril-sd.mjs` (`.github/workflows/system-dynamics.yml`) |
+| [`sites-cms-v1`](ontology/sites-cms-v1.mith) | `Site`, `SiteRevision`, `ContentEntry` (`Page`, `Post`), `Term`, `Asset`, `ImportReceipt`, `OwnerApproval`, `Hostname` | `src/mithril/sites_cms.cljc`, [MithrilPress](#mithrilpress) |
+| [`workspace-ops-v1`](ontology/workspace-ops-v1.mith) | Mithril Workspace SaaS vocabulary: workspace, product/service/capability, deployment, bot/automation, drift check, agreement/party/obligation, evidence | `test/mithril/workspace_ops_test.cljc` |
+| [`workspace-spend-v1`](ontology/workspace-spend-v1.mith) | spend and contract records on top of `workspace-ops-v1` (supplier account, usage, cost line, invoice, commitment, waste finding, remediation, `CsfLabel`); records only, no payment or automation | `test/mithril/workspace_spend_test.cljc` |
+| [`workspace-spend-v1-csf-functions.nq`](ontology/workspace-spend-v1-csf-functions.nq) | optional N-Quads metadata (`name`, `csfPrefix`) for the six NIST CSF v2 function individuals (`govern`, …) declared in `workspace-spend-v1` | none (data only) |
+| [`contract-acceptance-v1`](ontology/contract-acceptance-v1.mith) | contract acceptance policy rules R1–R11, contract document/quote/execution classes, SHACL shapes, BPMN procedures and decision questions on top of `workspace-ops-v1` | `src/mithril/contract_acceptance.cljc`, `bin/mithril-contract-acceptance.cljc` |
+
 ## Semantic core and execution core
 
 Mithril does not make RDF the program-execution IR and does not put OWL inside
@@ -1978,12 +2009,15 @@ Closed value sets (also `sh:in` in the ontology's SHACL shapes):
 
 | Term | Values |
 | --- | --- |
-| `datasetKind` | `synthetic-demo` (generated or fictional sample data), `workshop-export` (an illustrative diagram hand-authored in a workshop and exported from the viewer; not collected from live systems or customer records) |
+| `datasetKind` | `synthetic-demo` (generated or fictional sample data), `workshop-export` (an illustrative diagram hand-authored in a workshop and exported from the viewer; not collected from live systems or customer records), `public-registry-snapshot` (facts taken from pinned snapshots of public, licensed registers and records; still display-only) |
 | `diagram` `lens` | `layers`, `org`, `network`, `access`, `impersonation`, `shadow` (the lens a viewer restores on open) |
 | `diagram` `frame` | `org`, `network` (frame dimension for the access, impersonation and shadow-IT lenses) |
 
 Labels that imply live or customer data (`live`, `production`, `customer`, …)
-are refused. [`examples/twin-workshop-view.mith`](examples/twin-workshop-view.mith)
+are refused. A `public-registry-snapshot` document must cite its sources in a
+non-empty `citations` (`Citation` nodes); one without them is refused
+(`unsourced-public-data`, `mithril.twin/sourced-dataset-kinds` in
+[`src/mithril/twin.cljc`](src/mithril/twin.cljc)). [`examples/twin-workshop-view.mith`](examples/twin-workshop-view.mith)
 round-trips `workshop-export` with a saved lens and frame.
 
 ## Domain components
@@ -2044,8 +2078,12 @@ kbb --backend sci bin/mithril.cljc emit-desktop examples/mithril-desktop.mith
 kbb --backend sci --classpath "$CP" bin/mithril.cljc request examples/hello-web.mith lib/web/v1.mith GET /hello
 kbb --backend sci --classpath src bin/mithril-twin.cljc examples/twin-services.mith models GET /v1/models
 kbb --backend sci bin/mithril.cljc reason test/fixtures/reason/dm2-mini.mith test/fixtures/reason/conforming.nq
+node scripts/run-sci.mjs bin/mithril-contract-acceptance.cljc decide \
+  test/fixtures/workspace-ops/contract-acceptance/pass-customer-a-enterprise.nq
+node bin/mithril-sd.mjs run examples/sd/programs.mith growth
 kbb --backend sci --classpath "$(kbb -Spath):test" test/run.cljc
 kbb --backend sci --classpath "$CP":test test/run_synthesis.cljc
+node --test scripts/test-sd.mjs
 amu check src/mithril/runtime.kotoba --jvm-free
 ```
 
