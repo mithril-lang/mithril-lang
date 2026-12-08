@@ -53,6 +53,11 @@ enforce this yet; enforcement is tracked in MITHRIL-3009. Until then, a `.mith`
 ontology that uses terms outside DM2 is non-conforming even where the compiler
 accepts it.
 
+This repository does not contain any `.mts` ontology source yet. The checked
+ontologies in [`ontology/`](ontology/) are written directly as `.mith` (see
+[Ontologies in this repository](#ontologies-in-this-repository)); they are not
+generated from `.mts`.
+
 The Lisp comparison is deliberately limited to surface familiarity. Mithril makes no Common Lisp, Scheme, or Clojure dialect, macro, quote, syntax-quote, eval, or reader-compatibility claim. RDF, OWL, SHACL, and SPARQL carry graph meaning, constraints, entailment, and query semantics. Checked execution stays in Mithril's typed program IR and flows through Kotoba and Osaho to the Amu backend. Execution receipts and content identities record what was checked and run; they are evidence of those operations, not proof that an external system applied a change.
 
 Mithril is an ontology-based programming language with a canonical,
