@@ -38,6 +38,10 @@ place2Type as range). The compiler does not enforce this constraint yet
 (MITHRIL-3009); a `.mith` ontology outside DM2 is non-conforming even when the
 compiler accepts it.
 
+The [DM2 logical model proposal](dm2-logical-model.md) specifies ordered
+tuple places, IDEAS membership, origin and migration checks for a future
+profile. The current compiler does not implement that profile.
+
 ## S-form canonical spec §7 (approved package)
 
 Design: the Kotoba kir S-form grammar is the canonical authority for the
