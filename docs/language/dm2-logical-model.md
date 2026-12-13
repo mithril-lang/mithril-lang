@@ -19,7 +19,11 @@ Enterprise Architect (EA) model separately.
 
 * Dictionary rows marked `a. In Model` establish spelling, definition and whether
   a term is an association. The EA connectors establish generalization, membership
-  and place types. Preserve the original direction of each named connector.
+  and place types. Preserve the raw direction of each connector as migration
+  evidence, but do not confuse a UML dependency arrow with tuple order. For the
+  dependency-stereotyped `powertypeInstance` and `typeInstance` connectors, the
+  raw EA start is position 2 and the raw EA end is position 1; materialize the
+  DM2 tuple in the reverse order required by positions 1 and 2.
 * Preserve named external endpoints and record their origin. An unresolved,
   unnamed endpoint belongs in a diagnostic with its source location. Do not
   invent an IRI or silently count it as supported. The pinned extract records
@@ -85,15 +89,18 @@ The examples abbreviate the reference base with local names for readability.
 | `:rdfs/sub-property-of` | rdfs:subPropertyOf | associationOfInformation → tuple | 103 |
 | `:rdfs/domain` | rdfs:domain | activityPerformedByPerformer → Performer | 86 |
 | `:rdfs/range` | rdfs:range | activityPerformedByPerformer → Activity | 88 |
-| `dm2/powertype-instance` | ideas:powertypeInstance | Activity → ActivityType | 106 |
-| `dm2/type-instance` | ideas:typeInstance | Individual → SingletonIndividualType | 6 |
+| `dm2/powertype-instance` | ideas:powertypeInstance | ActivityType → Activity | 106 |
+| `dm2/type-instance` | ideas:typeInstance | SingletonIndividualType → Individual | 6 |
 | `dm2/place-type` | ideas:placeType | TupleType → Type, tuple → Thing | 2 |
 | `dm2/place3-type` | ideas:place3Type | associationOfInformation → InformationType | 1 |
 
 The local `ideas:` namespace is `https://mithril.fund/ontology/dm2/2.02/ideas#`.
 It is not an official DoD namespace. Both membership endpoints may denote
 terms with association facets. Validate the ordered pair against the pinned
-relations for base terms. Do not turn membership into RDF type, subclass,
+relations for base terms after applying the reversal contract above. For
+`powertypeInstance`, position 1 is the `Powertype` endpoint and position 2 the
+`Type` endpoint; for `typeInstance`, position 1 is the `Type` endpoint and
+position 2 the `Thing` endpoint. Do not turn membership into RDF type, subclass,
 inverse membership or a fact about an individual architecture.
 
 ## Type checking and lowering
@@ -152,6 +159,7 @@ are a regression oracle for that projection, not a universal DM2 requirement.
 | Subclass of Performer replaces Performer at place 1 | Accept if every inherited bound holds |
 | New term without a DM2 ancestor, cyclic parents or forged base origin | Reject with offending IRI and path |
 | Replace Type with Thing on TupleType | Reject widening, including on indirect subproperties |
+| Materialize raw EA connector `[Activity, ActivityType]` | Emit `ActivityType → Activity`, never the raw connector order |
 | Remove the third place or reverse a membership in the reference | Reject the changed pair even if counts match |
 | Remove a membership from a legacy conversion input | Report incomplete coverage, never synthesize it |
 | Unresolved endpoint, duplicate pair or conflicting place types | Reject with predicate, subject and source span |
