@@ -1,5 +1,7 @@
 # Original Cordis optional configuration tuples
 
+<!-- ontology-document: doc-test-qualification-native-named-tuples-readme -->
+
 Original registry.ts defines Spread<T> as undefined extends T ? [config?: T] : [config: T]. Context.plugin uses that alias for its configuration rest arguments. The prior checked type AST could emit ordinary tuples but could not preserve a tuple label or an optional element, so the actual original alias could not be represented.
 
 Tuple items now optionally use an exact structured named-tuple-item with name, boolean optional and datatype fields. They are admitted only inside tuple items; ordinary type nodes retain their old representation/emission. Labels are syntax rather than type/value bindings, and optional items cannot precede a required item. Existing collection/node/depth/scope/type checks remain and named wrappers charge their own node/depth. No raw source, expanded budgets or delegated TypeScript parser is added to the compiler. This adds only the actual named/optional tuple prerequisite; tuple rest/spread operations are not added.

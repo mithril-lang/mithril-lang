@@ -1,5 +1,7 @@
 # Phase 1 results (MITHRIL-2898): interim, 50.2 % of the matrix
 
+<!-- ontology-document: doc-research-ontology-format-bench-docs-phase1-results -->
+
 **Status: interim.** The run was paused at 21:28 JST on 2026-11-30. At that
 point 7,583 of the 15,120 pre-registered jobs were complete (50.2 %), and
 $74.14 had been spent.

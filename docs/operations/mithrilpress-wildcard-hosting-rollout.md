@@ -1,5 +1,7 @@
 # MithrilPress wildcard hosting rollout
 
+<!-- ontology-document: doc-docs-operations-mithrilpress-wildcard-hosting-rollout -->
+
 **Status: design and rollout gates only. No production DNS record, Worker
 Route, certificate, or deployment has been created.** The target is free public
 hosting for site owners. This does not make provider usage free for the operator:

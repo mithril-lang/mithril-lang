@@ -1,5 +1,7 @@
 # Verification
 
+<!-- ontology-document: doc-docs-language-spec-verification -->
+
 Status: normative v1 draft · 2026-11-26 · decision **D5** (SMT is the main
 tool, alongside a DL reasoner and SHACL; the trusted base stays small; Lean
 when needed). Uses identities from ipld-identity.md (D3) and outputs from

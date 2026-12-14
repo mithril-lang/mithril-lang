@@ -1,5 +1,7 @@
 # Native UMD declaration qualification
 
+<!-- ontology-document: doc-test-qualification-native-umd-declarations-readme -->
+
 Optional `umd-namespace` metadata in single declaration documents and declaration
 modules admits one bounded identifier and emits `export as namespace <name>;`.
 It does not register a global in Mithril's lexical registry, change runtime

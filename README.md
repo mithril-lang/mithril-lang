@@ -1,5 +1,7 @@
 # Mithril
 
+<!-- ontology-document: doc-readme -->
+
 - [Mithril Harness / System One implementation and continuation map](docs/harness-refactor-map-2026-10-10.md)
 
 ## Dataset specification and developer Quickstart

@@ -1,5 +1,7 @@
 # Mithril Dataset Quickstart
 
+<!-- ontology-document: doc-docs-dataset-quickstart -->
+
 Publication 0.1 is an experimental reference profile. It preserves RDF term
 spelling and graphs, compresses finite models with exact exceptions, and exports
 ordinary Arrow/Parquet data. Node.js 24+ and Python 3.10+ are required. There is

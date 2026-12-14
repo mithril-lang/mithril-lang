@@ -1,5 +1,7 @@
 # Mithril Dataset specifications
 
+<!-- ontology-document: doc-spec-readme -->
+
 Mithril Dataset is a project-owned, open specification for preserving RDF terms,
 finite computable storage models and dataset envelope metadata. It complements
 Parquet data files and Iceberg tables through explicit interchange contracts.

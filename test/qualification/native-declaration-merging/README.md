@@ -1,5 +1,7 @@
 # Native declaration merging
 
+<!-- ontology-document: doc-test-qualification-native-declaration-merging-readme -->
+
 Checked Mithril declarations now merge compatible class/interface, repeated
 interface, function/namespace, class/namespace, alias/namespace and repeated
 namespace groups. Ambient callable class/function groups and const/type-only

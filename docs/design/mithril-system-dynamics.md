@@ -1,5 +1,7 @@
 # Mithril system dynamics
 
+<!-- ontology-document: doc-docs-design-mithril-system-dynamics -->
+
 Mithril has a bounded system dynamics model over stock-and-flow diagrams. A
 model is inert JSON: stocks with initial values, parameters, constants, rates
 and auxiliaries. Rates and auxiliaries are bounded arithmetic expressions over

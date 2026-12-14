@@ -1,5 +1,7 @@
 # SMT contracts for checked modules (L1 prototype)
 
+<!-- ontology-document: doc-docs-design-smt-contracts -->
+
 Status: prototype behind an explicit entry point (`mithril.verify`,
 `mithril.verify-z3`). No existing pipeline calls it. Design reference:
 design v0.6 §6 (D5, layer L1) and stage V1.

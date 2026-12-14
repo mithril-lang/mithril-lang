@@ -1,5 +1,7 @@
 # Contract ledger (P3): contractual obligations on workspace-ops-v1
 
+<!-- ontology-document: doc-docs-design-contract-ledger-p3 -->
+
 **Status: design note + first example fixture (staging only).**
 Implements Organizer Item 323 P3 of `reports/mithril-self-ontology-plan-20261125.md`.
 This note does not change the workspace-ops-v1 vocabulary (`ontology/workspace-ops-v1.mith`,

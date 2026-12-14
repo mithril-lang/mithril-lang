@@ -1,5 +1,7 @@
 # Native multi-file ESM linking
 
+<!-- ontology-document: doc-test-qualification-native-js-esm-readme -->
+
 `mithril/native-js-esm-package` is a separate checked profile. It emits independent native ESM files instead of wrapping imports in package factories. The JavaScript engine owns linking, namespace identity, live bindings, native temporal dead zones and cycle evaluation. Existing NativeJsPackage remains acyclic and its previous artifacts and admission rules are retained.
 
 The manifest has name/imports/modules/reexports. Each module has name/source/dependencies/links: ordered unique dependencies include named links and can include side-effect-only imports; each link has import/module/export. Local `.mith` basenames, source identity, exact bounded source/capability sets, link membership, reachability and every leaf are admitted before emission. Private/default reexport aliases must also resolve to a real binding; originless alias cycles refuse. Native root `export *` excludes default, merges repeated paths to the same binding, and suppresses distinct binding origins with a shared name. Named default imports and explicit reexports retain native behavior.

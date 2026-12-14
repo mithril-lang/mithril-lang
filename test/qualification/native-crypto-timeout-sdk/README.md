@@ -1,5 +1,7 @@
 # Complete crypto and timeout SDK qualification
 
+<!-- ontology-document: doc-test-qualification-native-crypto-timeout-sdk-readme -->
+
 Stage 30 retains both complete original source files, eleven declarations,
 eight runtime exports and four public type exports. Both actual CLI labels
 compile their own Mithril ESM and declaration modules. Runtime evidence is

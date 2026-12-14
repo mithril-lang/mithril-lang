@@ -1,5 +1,7 @@
 # Mithril plugin contract v1
 
+<!-- ontology-document: doc-lib-fund-mithril-interop-docs-plugins -->
+
 Repository and plugin IDs use reverse DNS rooted at `mithril.fund`: `fund.mithril.*`.
 Names describe ownership and specification, not endorsement by SISO or IEEE.
 

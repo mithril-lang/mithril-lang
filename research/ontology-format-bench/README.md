@@ -1,5 +1,7 @@
 # Ontology-format bench
 
+<!-- ontology-document: doc-research-ontology-format-bench-readme -->
+
 Which ontology representation can an AI agent generate, edit, reason over and
 repair best, one-shot and in a checker-feedback loop? This directory holds the
 measurement apparatus for that study (Linear MITHRIL-2894). This README covers

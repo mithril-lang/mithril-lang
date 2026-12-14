@@ -1,5 +1,7 @@
 # MithrilPress exact-host attachment and cost gate
 
+<!-- ontology-document: doc-docs-operations-mithrilpress-free-edge-protection -->
+
 **Status: exact Worker Custom Domains are the required default host method, but
 none is provisioned.** The public URL pattern remains
 `label.sites.mithril.love` under `*.sites.mithril.love`. The shared Worker

@@ -1,5 +1,7 @@
 # Mithril language specification (normative v1 draft)
 
+<!-- ontology-document: doc-docs-language-spec-readme -->
+
 Status: normative v1 draft, 2026-11-26. Implements owner decisions D1–D11
 (2026-11-25). The documents below are the normative text for those decisions.
 Where code in this repository differs from them, each document lists the gap

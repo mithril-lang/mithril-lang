@@ -1,5 +1,7 @@
 # Representing the DoDAF 2.02 logical model in Mithril
 
+<!-- ontology-document: doc-docs-language-dm2-logical-model -->
+
 **Design proposal, not implemented by the v1 compiler.** The semantic authority
 for this profile is the [DoDAF 2.02 logical model](https://dowcio.war.gov/Library/DoD-Architecture-Framework/dodaf20_logical/).
 A consumer should be able to recover the named schema relationships from a single

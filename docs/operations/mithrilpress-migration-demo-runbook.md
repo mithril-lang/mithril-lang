@@ -1,5 +1,7 @@
 # MithrilPress synthetic migration demo runbook
 
+<!-- ontology-document: doc-docs-operations-mithrilpress-migration-demo-runbook -->
+
 This runbook demonstrates the current WordPress-supported subset with synthetic
 content on a local Worker, local D1, and local R2 emulator. It does not read or
 contact a prospect website, send email, deploy Cloudflare resources, create DNS,

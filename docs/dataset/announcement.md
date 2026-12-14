@@ -1,5 +1,7 @@
 # Introducing Mithril Dataset specification 0.1
 
+<!-- ontology-document: doc-docs-dataset-announcement -->
+
 Mithril Dataset 0.1 is now available as a public draft specification with a
 reference implementation, conformance vectors and a Python Quickstart.
 It preserves RDF term spelling, named/default graphs and explicit empty-graph

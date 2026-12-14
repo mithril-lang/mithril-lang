@@ -1,5 +1,7 @@
 # fund.mithril.lib.graph-viewer
 
+<!-- ontology-document: doc-lib-fund-mithril-graph-viewer-readme -->
+
 Presentation-only Mithril graph viewer. Four layouts: semantic overview,
 focus orbits, workflow swimlanes, and recorded-step history. Framework-free
 ES modules, accessible SVG node controls, independent instances, no runtime

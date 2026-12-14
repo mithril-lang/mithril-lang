@@ -1,5 +1,7 @@
 # Original Schema binding observations
 
+<!-- ontology-document: doc-test-fixtures-schema-binding-patterns-readme -->
+
 The pinned original TypeScript SHA256 is
 `a6647b515659cf439b701fa9f9574c9c310ce3872d26a13a81e9fa4d02ba10ad`.
 `schema-binding-patterns-provenance.json` records exact source, offsets and hashes

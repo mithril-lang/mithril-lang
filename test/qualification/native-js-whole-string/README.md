@@ -1,5 +1,7 @@
 # Complete CosmoKit string runtime and System One evaluation
 
+<!-- ontology-document: doc-test-qualification-native-js-whole-string-readme -->
+
 The product source is examples/native-js-string.mith: all eight public normal
 functions, private tokenizer and two identity aliases, native JavaScript host
 forms with String/JSON grants. No embedded JavaScript, eval, TypeScript delegation

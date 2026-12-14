@@ -1,5 +1,7 @@
 # Intended local change boundary
 
+<!-- ontology-document: doc-docs-design-codegraph-change-manifest -->
+
 2026-10-08. The checkout also contains unrelated simulation-stack work. This
 manifest makes the codegraph/language work reviewable without staging or
 modifying that work. No commit or publication is asserted.

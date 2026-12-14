@@ -1,5 +1,7 @@
 # Canonical S-form
 
+<!-- ontology-document: doc-docs-language-spec-sform-canonical -->
+
 Status: normative v1 draft · 2026-11-26 · decisions **D1** (S-form only is
 normative; EDN-style forms are input sugar), with consequences for D3 and D11.
 

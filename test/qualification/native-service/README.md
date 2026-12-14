@@ -1,5 +1,7 @@
 # Complete Cordis Service and original native index
 
+<!-- ontology-document: doc-test-qualification-native-service-readme -->
+
 The complete original Service program body is independently authored as checked Mithril forms. The Cordis manifest adds it to the already complete core/CosmoKit/utils/logger/reflect graph, producing 15 actual native ESM modules and the original index's 26 public values. Root star reexports preserve the original index order (context, events, fiber, logger, registry, service, utils); the original has no default export. This manifest is the original star-only index expressed through the checked package API, not a new facade with a reduced public surface.
 
 Authoring uses pinned original TSC program output as an operator-side AST inventory only. Emitted Mithril source and compiler/runtime have no TypeScript dependency, original graph import, raw-JS evaluation or delegated implementation. Native Service class/fields/static symbols/constructor, immediate registration, callable construction, filter, extension, intercept config merging and Symbol.hasInstance are all present. Existing compiler/checker/scope/node/depth/member guards are unchanged. No source scope adapters were needed for Service.

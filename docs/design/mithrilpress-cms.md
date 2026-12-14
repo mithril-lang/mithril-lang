@@ -1,5 +1,7 @@
 # MithrilPress: WordPress-compatible migration CMS
 
+<!-- ontology-document: doc-docs-design-mithrilpress-cms -->
+
 **Status: OSS implementation prototype, published in PRs #114 and #115 on
 2026-10-21.** The Mithril content ontology and pure import/chat boundaries,
 Cloudflare Worker/D1 adapter, bounded WordPress import and read-only

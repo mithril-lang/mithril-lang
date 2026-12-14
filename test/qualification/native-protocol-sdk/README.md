@@ -1,5 +1,7 @@
 # Complete native Protocol SDK
 
+<!-- ontology-document: doc-test-qualification-native-protocol-sdk-readme -->
+
 This stage checks the entire five-file Protocol source at DeepSeek Harness
 commit `441416c0048aa4281bffe59c1c7b5e13e08a9ec1`. Four checked Mithril runtime
 modules link to the existing complete 16-module native Cordis runtime. Five

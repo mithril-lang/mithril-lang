@@ -1,5 +1,7 @@
 # Native declaration programs
 
+<!-- ontology-document: doc-test-qualification-native-declaration-program-readme -->
+
 A checked `mithril/native-js-declaration-program` ties a finite set of inert
 `mithril/native-js-declaration-module` sources to a checked native ESM graph.
 Modules have named/type-only/namespace/side-effect imports and named/type-only/star

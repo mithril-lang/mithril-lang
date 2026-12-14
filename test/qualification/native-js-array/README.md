@@ -1,5 +1,7 @@
 # Complete native CosmoKit array runtime and System One evaluation
 
+<!-- ontology-document: doc-test-qualification-native-js-array-readme -->
+
 `examples/native-js-array.mith` implements all seven runtime exports of the
 original `vendor/cosmokit/src/array.ts` as checked inert Mithril Form source:
 contain, intersection, difference, union, deduplicate, remove, makeArray.

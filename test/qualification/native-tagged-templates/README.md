@@ -1,5 +1,7 @@
 # Native tagged template qualification
 
+<!-- ontology-document: doc-test-qualification-native-tagged-templates-readme -->
+
 Stage 33 admits `mithril/host-tagged-template` with a checked tag expression,
 a `raw` vector of one to 65 lexical template parts and a `values` vector of
 zero to 64 checked substitutions. The raw vector must contain exactly one more

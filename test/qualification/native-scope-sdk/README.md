@@ -1,5 +1,7 @@
 # Native Scope public root SDK
 
+<!-- ontology-document: doc-test-qualification-native-scope-sdk-readme -->
+
 The complete original two-file Scope declaration graph from pinned Harness
 commit `441416c0048aa4281bffe59c1c7b5e13e08a9ec1` is expressed as inert
 Mithril declarations. All 19 original declarations are compared structurally,

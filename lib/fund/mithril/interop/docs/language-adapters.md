@@ -1,5 +1,7 @@
 # Common library IDs and language adapters (v0.4)
 
+<!-- ontology-document: doc-lib-fund-mithril-interop-docs-language-adapters -->
+
 The public repository name, library ID and language namespace are identical:
 
 | ID | Operations |

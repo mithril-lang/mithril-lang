@@ -1,5 +1,7 @@
 # Native Brand public root SDK
 
+<!-- ontology-document: doc-test-qualification-native-brand-sdk-readme -->
+
 The complete Brand source from pinned Harness commit
 `441416c0048aa4281bffe59c1c7b5e13e08a9ec1` is expressed in Mithril,
 including both identity functions and all five original declarations. Original

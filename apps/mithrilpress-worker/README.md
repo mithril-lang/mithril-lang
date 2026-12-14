@@ -1,5 +1,7 @@
 # Mithril Sites Worker
 
+<!-- ontology-document: doc-apps-mithrilpress-worker-readme -->
+
 Product name: **Mithril Sites** (formerly MithrilPress). Existing package and
 Worker names, `apps/mithrilpress-worker` paths, `/_mithrilpress` APIs,
 `X-MithrilPress-*` headers and stored database identifiers are compatibility

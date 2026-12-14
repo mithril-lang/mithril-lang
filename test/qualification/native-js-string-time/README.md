@@ -1,5 +1,7 @@
 # String/time native language prerequisites and System One evaluation
 
+<!-- ontology-document: doc-test-qualification-native-js-string-time-readme -->
+
 Complete CosmoKit string.ts/time.ts need native regex literals, receiver-preserving
 method argument spread and native <=, *, /, unary +. HostRegExp takes exact
 @type/pattern/flags strings; compiler RegExp validates/canonicalizes pattern syntax,

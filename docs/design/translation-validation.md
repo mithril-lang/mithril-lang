@@ -1,5 +1,7 @@
 # Translation validation for checked modules (L2 design)
 
+<!-- ontology-document: doc-docs-design-translation-validation -->
+
 Status: design. The L1 prototype it builds on is in `smt-contracts.md`.
 Reference: design v0.6 §6 (L2), transpiler design §7.2 (differential tests).
 

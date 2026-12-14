@@ -1,5 +1,7 @@
 # Local validation — 2026-10-08
 
+<!-- ontology-document: doc-docs-design-codegraph-validation-20261008 -->
+
 The compiler remains based on Amu. These are Nbb/SCI compatibility results,
 not native Amu, CI, deployment or installed-client evidence.
 

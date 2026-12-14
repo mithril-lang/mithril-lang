@@ -1,5 +1,7 @@
 # Phase 1 pre-registration (MITHRIL-2910)
 
+<!-- ontology-document: doc-research-ontology-format-bench-docs-preregistration -->
+
 Registered on 2026-11-30, before any Phase 1 data. The only model calls so far
 are the four smoke-test calls listed in
 [`runner/smoke-2026-11-30.json`](../runner/smoke-2026-11-30.json). Those calls

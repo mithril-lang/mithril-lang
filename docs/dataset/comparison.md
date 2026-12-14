@@ -1,5 +1,7 @@
 # Where Mithril Dataset fits in a modern data lake
 
+<!-- ontology-document: doc-docs-dataset-comparison -->
+
 An engineering introduction, checked on 2026-10-11 against Mithril Dataset
 publication 0.1 and the primary sources linked below. This article is explanatory;
 the [versioned specification](../../spec/v0.1/specification.md) is authoritative.

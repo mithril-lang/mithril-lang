@@ -1,5 +1,7 @@
 # fund.mithril.lib.xml
 
+<!-- ontology-document: doc-lib-fund-mithril-xml-readme -->
+
 Independent specification plugin for Mithril JSON RPC v1. Plugin ID `fund.mithril.lib.xml`.
 
 Operations: xml-import, xml-export, xml-patch, xml-project.

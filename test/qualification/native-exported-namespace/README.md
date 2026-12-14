@@ -1,5 +1,7 @@
 # Native exported namespaces and YAML public ESM declarations
 
+<!-- ontology-document: doc-test-qualification-native-exported-namespace-readme -->
+
 Declaration program modules accept `namespace-exports`, a bounded vector of
 `local`, `export` and `runtime-export` records. The local must be a value namespace
 import from an internal module with an actual native runtime identity. The selected

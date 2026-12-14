@@ -1,5 +1,7 @@
 # System One stream failure investigation
 
+<!-- ontology-document: doc-test-qualification-native-js-module-init-harness-investigation -->
+
 Observed public receipt:170.001seconds, incomplete_refactor_stream, no completed ID,
 usage, source or monetary cost. One attempt, zero model repairs. Input feasibility
 was independently proved before inference, so no malformed-control attribution.

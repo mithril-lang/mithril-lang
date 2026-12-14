@@ -1,5 +1,7 @@
 # Language site source
 
+<!-- ontology-document: doc-site-lang-mithril-fund-readme -->
+
 This directory is the static document root intended for `lang.mithril.fund`.
 It has no build-time JavaScript, remote assets, or runtime dependencies.
 

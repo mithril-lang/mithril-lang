@@ -1,5 +1,7 @@
 # Native interface heritage and signatures
 
+<!-- ontology-document: doc-test-qualification-native-interface-signatures-readme -->
+
 The original Cordis type graph needs inherited interfaces, callable/constructable
 Plugin interfaces, computed keys, Context dispatch overloads and explicit receiver
 parameters before class/interface/namespace merging can preserve those contracts.

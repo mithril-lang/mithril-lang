@@ -1,5 +1,7 @@
 # Explicit native ambient imports
 
+<!-- ontology-document: doc-test-qualification-native-ambient-imports-readme -->
+
 Native modules may opt selected existing `imports` into `ambient_imports`.
 Those references emit native free identifiers, so callbacks reconstructed by
 `new Function` resolve the current realm's globals, including ordinary getter

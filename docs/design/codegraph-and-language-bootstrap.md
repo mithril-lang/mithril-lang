@@ -1,5 +1,7 @@
 # Code graph and Mithril language bootstrap
 
+<!-- ontology-document: doc-docs-design-codegraph-and-language-bootstrap -->
+
 Mithril now declares its own language kernel and codegraph application in
 Mithril Form. The local codegraph implementation extracts an inert syntax
 tree, resolves indexed names and explicit document links, retains source

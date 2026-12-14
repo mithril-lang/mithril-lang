@@ -1,5 +1,7 @@
 # Explicit mutable module function bindings
 
+<!-- ontology-document: doc-test-qualification-native-function-namespace-readme -->
+
 Functions opt into assignment with boolean `mutable: true`; `FunctionSet` requires that exact module function and an unshadowed target. Unknown, immutable, imported, lexical-local, parameter, catch/loop, native named self and malformed targets refuse. Assignment RHS uses its own value/coroutine context. The 24 refusal cases include own-scope transfer and suspension boundaries.
 
 The new native ESM profile retains actual hoisted function declarations, native cyclic imports, live aliases and native assignment completion. Factories use `let` only for opted-in functions and initialize functions before a binding containing FunctionSet; existing function flags absent preserve old `const` factories and frozen bytes. Factory exports retain their existing snapshot semantics, not ESM live aliases.

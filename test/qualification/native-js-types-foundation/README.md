@@ -1,5 +1,7 @@
 # Native arguments/type-operator foundation and actual System One evaluation
 
+<!-- ontology-document: doc-test-qualification-native-js-types-foundation-readme -->
+
 This is the next language prerequisite for the **whole** CosmoKit types.ts runtime:
 is, Binary namespace and four aliases, clone and deepEqual. The full original
 source is included in the selected task. No scalar-only module is substituted

@@ -1,5 +1,7 @@
 # Native module augmentation
 
+<!-- ontology-document: doc-test-qualification-native-module-augmentation-readme -->
+
 Declaration modules may carry a finite optional `augmentations` vector. Each group
 names an admitted internal module and public interface declarations. The checker
 merges each interface into the target module's type table while retaining an

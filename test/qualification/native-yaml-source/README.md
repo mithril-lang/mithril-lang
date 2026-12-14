@@ -1,5 +1,7 @@
 # Complete native YAML runtime source qualification
 
+<!-- ontology-document: doc-test-qualification-native-yaml-source-readme -->
+
 The 29 own Mithril modules derive from the entire pinned js-yaml 4.2.0 bundled
 ESM source, SHA-256 `5b4536e72a2203aa6f159630caeefde35a95d8f95620f5a1d3c48efe3a0e76fa`.
 The original archive and license are retained in `test/fixtures/native-esm-namespaces`.

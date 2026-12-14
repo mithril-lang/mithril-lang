@@ -1,5 +1,7 @@
 # Phase 1 preparation (MITHRIL-2910): status
 
+<!-- ontology-document: doc-research-ontology-format-bench-docs-phase1-prep -->
+
 All seven deliverables are in this directory. The details are in the README
 section [Phase 1 preparation](../README.md#phase-1-preparation-mithril-2910)
 and in [preregistration.md](preregistration.md).

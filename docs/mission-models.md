@@ -1,5 +1,7 @@
 # Mission model integration v1
 
+<!-- ontology-document: doc-docs-mission-models -->
+
 Mithril can compile normalized architecture, scenario, order, information,
 workflow, decision and form records into one validated typed model. The module
 is `mithril.mission`; the standalone entry point is `bin/mithril-mission.cljc`.

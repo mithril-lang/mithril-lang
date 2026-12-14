@@ -1,5 +1,7 @@
 # @mithril-lang/runtime
 
+<!-- ontology-document: doc-packages-runtime-readme -->
+
 The Mithril language as one plain ES module (`dist/runtime.mjs`). Consumers run
 it with no nbb, kbb, shadow-cljs or other Kotoba toolchain. That stays inside
 this repository's build. It has no imports and no Node built-ins, so it runs in

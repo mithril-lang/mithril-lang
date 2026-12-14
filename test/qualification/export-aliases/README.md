@@ -1,5 +1,7 @@
 # Export alias qualification
 
+<!-- ontology-document: doc-test-qualification-export-aliases-readme -->
+
 Measured 2026-10-07, operator-authored source. System One's visible public error
 was `temporarily_unavailable`; no proposal, completion ID, inference receipt,
 tokens or provider latency were observed. This is not a model-only success.

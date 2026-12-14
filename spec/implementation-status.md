@@ -1,5 +1,7 @@
 # Implementation status and adoption roadmap
 
+<!-- ontology-document: doc-spec-implementation-status -->
+
 | Capability | Publication 0.1 |
 | --- | --- |
 | Exact tuple/empty-graph round-trip | Implemented |

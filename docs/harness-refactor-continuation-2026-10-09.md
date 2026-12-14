@@ -1,5 +1,7 @@
 # Mithril Harness and System One continuation map
 
+<!-- ontology-document: doc-docs-harness-refactor-continuation-2026-10-09 -->
+
 > Historical checkpoints below retain their original observation times. Use the
 > [current consolidated map](harness-refactor-map-2026-10-10.md) for current status
 > and next work; earlier pending states may have been superseded.

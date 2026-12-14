@@ -1,5 +1,7 @@
 # Mutable declaration bindings
 
+<!-- ontology-document: doc-test-qualification-native-mutable-declarations-readme -->
+
 Checked native declaration AST accepts `kind:"let"` with the same exact name/exported/
 datatype fields as const. It participates in value registration, private lexical frames,
 namespace value detection, typeof/member queries, explicit local exports, imports and

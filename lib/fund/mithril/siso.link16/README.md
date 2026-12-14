@@ -1,5 +1,7 @@
 # fund.mithril.lib.siso.link16
 
+<!-- ontology-document: doc-lib-fund-mithril-siso-link16-readme -->
+
 Independent specification plugin for Mithril JSON RPC v1. Plugin ID `fund.mithril.lib.siso.link16`.
 
 Operations: link16-encode, link16-decode, link16-loopback, link16-send, link16-receive.

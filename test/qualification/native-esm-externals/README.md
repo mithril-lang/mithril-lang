@@ -1,5 +1,7 @@
 # Explicit external modules in native ESM
 
+<!-- ontology-document: doc-test-qualification-native-esm-externals-readme -->
+
 The native ESM manifest may declare `externals` with a qualified `name`, bounded
 bare-package or `node:` `specifier`, and explicit `exports`. Source modules list
 these identities in their ordered `dependencies` and use ordinary named `links`.

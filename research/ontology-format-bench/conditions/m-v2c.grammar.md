@@ -1,3 +1,5 @@
+<!-- ontology-document: doc-research-ontology-format-bench-conditions-m-v2c-grammar -->
+
 **Document.** Mithril M-v2c canonical S-form: top-level terms, at most one `(Ontology (iri "<O>") axiom …)`, then `(shapes …)`, `(dataset …)`. Only lists, symbols, strings, integers.
 **Names.** IRIs in full: `(iri "https://…#A")`, no prefixes. Entities are wrapped: `(Class (iri …))`, `(ObjectProperty (iri …))`, `(NamedIndividual (iri …))`.
 **Axioms.** OWL 2 Functional-Style heads: `(Declaration (Class (iri "…#A")))`, `(SubClassOf (Class (iri "…#A")) (Class (iri "…#B")))`, EquivalentClasses, DisjointClasses, ObjectPropertyDomain, ObjectPropertyRange, FunctionalObjectProperty, ClassAssertion, ObjectPropertyAssertion, DataPropertyAssertion, AnnotationAssertion.

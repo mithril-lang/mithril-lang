@@ -1,3 +1,5 @@
+<!-- ontology-document: doc-research-ontology-format-bench-conditions-m-v2s-grammar -->
+
 **Document.** Mithril M-v2s (S-form plus sugar): top-level terms: at most one `(Ontology (iri "<O>") axiom …)`, then `(shapes …)`, `(graph …)`.
 **Names.** Keywords are IRIs: `:p/local` for the task's prefixes; `:xsd/…`, `:rdfs/…`, `:owl/…` are built in. Entities are wrapped: `(Class :ex/A)`, `(ObjectProperty :ex/p)`, `(NamedIndividual :ex/i)`.
 **Axioms.** OWL 2 Functional-Style heads: `(Declaration (Class :ex/A))`, `(SubClassOf (Class :ex/A) (Class :ex/B))`, EquivalentClasses, DisjointClasses, ObjectPropertyDomain, ObjectPropertyRange, FunctionalObjectProperty, ClassAssertion, ObjectPropertyAssertion, DataPropertyAssertion, AnnotationAssertion.

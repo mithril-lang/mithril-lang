@@ -1,5 +1,7 @@
 # Checked optional and variadic tuples
 
+<!-- ontology-document: doc-test-qualification-native-variadic-tuples-readme -->
+
 The Mithril declaration checker admits tuple-only optional/rest wrappers and named
 rest items. Direct array rests and explicit fixed tuple spreads carry enclosing
 optional/array-rest ordering constraints. Generic spreads remain distinct from

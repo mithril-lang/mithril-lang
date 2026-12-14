@@ -1,5 +1,7 @@
 # Contract acceptance policy (Organizer Item 471)
 
+<!-- ontology-document: doc-docs-design-contract-acceptance-policy -->
+
 **Status: design note. Source of truth is `ontology/contract-acceptance-v1.mith`.**
 This note summarises the Owner's contract-acceptance decision of 2026-11-26 and
 maps each rule (R1..R11) to the SHACL shapes that enforce it. It does not

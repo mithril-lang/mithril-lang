@@ -1,5 +1,7 @@
 # Native property deletion, loop bindings and object methods for reflect
 
+<!-- ontology-document: doc-test-qualification-native-js-reflect-prerequisites-readme -->
+
 The original Cordis reflect source at upstream
 441416c0048aa4281bffe59c1c7b5e13e08a9ec1 requires three additional native syntax
 features after the coroutine prerequisite: delete properties during service

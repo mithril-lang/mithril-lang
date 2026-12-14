@@ -1,5 +1,7 @@
 # Checked const generic parameters
 
+<!-- ontology-document: doc-test-qualification-native-const-generics-readme -->
+
 Eligible signature and class parameter forms now accept an optional boolean `const`
 field. Functions, methods (including computed/static), call/construct signatures,
 function/constructor types and classes preserve const modifiers in emitted declarations.

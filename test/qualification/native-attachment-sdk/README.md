@@ -1,5 +1,7 @@
 # Complete native Attachment SDK
 
+<!-- ontology-document: doc-test-qualification-native-attachment-sdk-readme -->
+
 Stage 32 retains all six original Attachment files from DeepSeek Harness commit
 `441416c0048aa4281bffe59c1c7b5e13e08a9ec1`. Five runtime modules use the complete
 canonical 16-module native Cordis graph and the actual `node:buffer` external.

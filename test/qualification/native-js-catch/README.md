@@ -1,5 +1,7 @@
 # Catch and complete error composition prerequisite
 
+<!-- ontology-document: doc-test-qualification-native-js-catch-readme -->
+
 `HostTryCatch` admits exactly body/binding/handler. Its fresh catch binding exists only in the handler, can shadow an outer binding and is immutable in this source profile. A handler exception propagates out rather than being caught again. Lexical arrows in the body/handler retain the enclosing normal function's this, arguments and new.target. Catch can compose with the existing HostTryFinally; native JS controls exceptional completion and finalizer order.
 
 `HostOptionalGet` admits exactly object/key and emits native optional computed access. Receiver evaluation occurs once; nullish receivers skip key evaluation, whereas other values retain native boxing/getter/throw behavior. Collections, shared expression nodes and depth stay under the existing source budgets; arbitrary source fields are refused.

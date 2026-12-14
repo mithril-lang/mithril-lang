@@ -1,5 +1,7 @@
 # Mithril Harness / System One: consolidated implementation map
 
+<!-- ontology-document: doc-docs-harness-refactor-map-2026-10-10 -->
+
 Checkpoint: 2026-10-10 JST. This record separates delivered compiler work,
 operator candidate probes and remaining product/evaluation gates. Earlier
 [continuation entries](harness-refactor-continuation-2026-10-09.md) are historical.

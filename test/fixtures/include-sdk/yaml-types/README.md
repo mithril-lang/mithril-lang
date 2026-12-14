@@ -1,4 +1,6 @@
 # Installation
+
+<!-- ontology-document: doc-test-fixtures-include-sdk-yaml-types-readme -->
 > `npm install --save @types/js-yaml`
 
 # Summary

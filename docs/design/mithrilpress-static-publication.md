@@ -1,5 +1,7 @@
 # MithrilPress optional static publication plane
 
+<!-- ontology-document: doc-docs-design-mithrilpress-static-publication -->
+
 **Scope boundary:** this is an optional, capped publication adapter, not the
 default hosting topology. The requested default remains one shared
 tenant-aware Worker and D1 hostname registry with exact Worker Custom Domains

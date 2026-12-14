@@ -1,5 +1,7 @@
 # Mithril `.mith` artifacts on Amu native selfhost
 
+<!-- ontology-document: doc-docs-design-amu-selfhost-integration -->
+
 The Amu native CLI routes checked `.mith` sources through their existing
 Mithril compiler, then lowers the resulting program or artifact to Kotoba. The
 adopted Amu G3 compiler emits an `aarch64-macos` `.kseed` artifact.

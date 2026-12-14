@@ -1,5 +1,7 @@
 # Source-owned declaration composition
 
+<!-- ontology-document: doc-test-qualification-native-declaration-composition-readme -->
+
 Stage 35 admits a bounded set of complete native ESM runtime packages and
 complete Mithril declaration programs before emitting declarations into separate
 owner directories. Actual published producer entries bind external runtime

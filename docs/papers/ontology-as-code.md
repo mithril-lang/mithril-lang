@@ -1,5 +1,7 @@
 # Ontology as Code: Executable Ontology as a Language Design Discipline
 
+<!-- ontology-document: doc-docs-papers-ontology-as-code -->
+
 > This manuscript is a source draft for review. It is not a claim of external publication.
 >
 > Added on 2026-12-08: `.mts` stays the authored source. The `.mith`

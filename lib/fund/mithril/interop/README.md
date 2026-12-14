@@ -1,5 +1,7 @@
 # fund.mithril.lib.interop
 
+<!-- ontology-document: doc-lib-fund-mithril-interop-readme -->
+
 Common Mithril native plugin host (JSON RPC v1), compatibility facade and discovery.
 Implementation modules live in specification repositories; no adapter is built into this host.
 Install only trusted plugins: entry points execute installed Python code. No runtime download or automatic installation occurs.
