@@ -1,5 +1,7 @@
 # Ordered native object spreads and actual System One evaluation
 
+<!-- ontology-document: doc-test-qualification-native-js-object-spreads-readme -->
+
 Whole CosmoKit types.ts deepEqual uses Object.keys({...a,...b}). Existing single
 HostSpread could not represent ordered multiple native CopyDataProperties steps.
 Reflect/Object.assign/entries emulation adds observable lookup/operation differences.

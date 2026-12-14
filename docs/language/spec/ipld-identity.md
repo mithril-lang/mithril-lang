@@ -1,5 +1,7 @@
 # IPLD identity: canonicalization, DAG-CBOR and CIDv1
 
+<!-- ontology-document: doc-docs-language-spec-ipld-identity -->
+
 Status: normative v1 draft · 2026-11-26 · decisions **D3** (identity = semantic
 canonicalization → DAG-CBOR → CIDv1; the data tier keeps graph-digest next to the CID;
 the code-tier Definition CID becomes a real CIDv1), **D4** (evaluation runs on

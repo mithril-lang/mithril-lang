@@ -1,5 +1,7 @@
 # WASM spike (Item 224 §C, docs only)
 
+<!-- ontology-document: doc-docs-wasm-spike -->
+
 Question: can Mithril modules (`mithril.module` → `mithril.module-lower`) gain a
 WebAssembly backend, and what would `module_lower_wasm` require?
 

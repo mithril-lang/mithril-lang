@@ -1,5 +1,7 @@
 # Adapter design and evidence boundaries
 
+<!-- ontology-document: doc-lib-fund-mithril-interop-docs-design -->
+
 The language core owns model types, reference integrity, source provenance and
 pure transition admission. The specification plugin repos own native parsers/serializers and host
 effects; this common repo owns discovery and the RPC contract. The shared boundary is JSON, binary data uses base64/hex, and large

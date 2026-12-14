@@ -1,5 +1,7 @@
 # Checked native module packages
 
+<!-- ontology-document: doc-test-qualification-native-js-package-readme -->
+
 The native package profile composes genuine checked Mithril leaves into a public JavaScript ESM library. `examples/native-js-cosmokit.mith` declares the original six-module CosmoKit index. The package checker resolves imports, initializes shared dependencies once in source DFS order, and preserves actual exported function/object identity. Explicit-grant artifacts validate the aggregate capability keys before initialization; public library artifacts use compiler-owned lazy global getters and expose only the original 40 public names.
 
 This profile admits **acyclic, unambiguous packages**. It refuses cycles, ambiguous star exports, unknown/unreachable modules, incorrect grants, undeclared links, changed source identities, unsafe source paths, and bounded collection/source violations. The CLI accepts only `js` or `js-browser`, reads regular local `.mith` leaves, and completes admission before writing output. The existing restricted guest checker refuses native packages.

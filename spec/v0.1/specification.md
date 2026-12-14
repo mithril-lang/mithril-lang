@@ -1,5 +1,7 @@
 # Mithril Dataset specification 0.1
 
+<!-- ontology-document: doc-spec-v0-1-specification -->
+
 Status: **draft**. Profile: `mithril.computable-segments/reference-v1`.
 Publication date: 2026-10-09. License: Apache-2.0 (repository LICENSE).
 

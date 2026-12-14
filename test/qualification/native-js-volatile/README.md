@@ -1,5 +1,7 @@
 # Complete native volatile runtime and actual System One evaluation
 
+<!-- ontology-document: doc-test-qualification-native-js-volatile-readme -->
+
 `examples/native-js-volatile.mith` implements all four runtime exports from
 CosmoKit volatile.ts: createVolatile, isVolatile, volatileEntries, updateVolatile.
 This is genuine inert Mithril Form source. It delegates only primitive builtin

@@ -1,5 +1,7 @@
 # Checked guest closure vocabulary
 
+<!-- ontology-document: doc-test-qualification-module-guest-closures-readme -->
+
 The maintained runner includes six new tests and passes 65/351 using candidate
 source/test mounts and frozen published dependencies in offline Node bootstrap.
 The same runner against an archive of published 7d855a source reports 6 failures

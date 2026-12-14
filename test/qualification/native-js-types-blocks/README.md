@@ -1,5 +1,7 @@
 # Native loops, ToString and exported values: actual System One evaluation
 
+<!-- ontology-document: doc-test-qualification-native-js-types-blocks-readme -->
+
 This wave closes language prerequisites for the whole CosmoKit types.ts runtime.
 It does not qualify that whole module or the complete Harness API/plugin/Session.
 

@@ -1,5 +1,7 @@
 # Native source prerequisites for Cordis logger
 
+<!-- ontology-document: doc-test-qualification-native-js-logger-prerequisites-readme -->
+
 The pinned original Cordis logger uses class static initialization blocks, variadic lexical arrows, native integer hashing and a formatter closure that refers to a later class declaration. This change supplies those checked source semantics before porting the complete logger. [The executable Mithril control module](../../../examples/native-js-logger-prerequisites.mith) exercises all four; it is a syntax/semantics control, not a replacement logger implementation.
 
 NativeClass members can contain an exact `kind: "static-block", body` node. It emits an actual native static block in the original member sequence. No key, static flag, parameters or arbitrary source is accepted. Block bodies lower directly in effect mode, with no synthetic return or helper function. Native class evaluation supplies computed-key-before-initializer order, one-time ordered static effects, block-local lexical scope, home-object super, class this, new.target undefined and abrupt completion. Static blocks and lexical arrows within them cannot read arguments or call super(); nested normal functions regain their own contexts and cannot inherit super.

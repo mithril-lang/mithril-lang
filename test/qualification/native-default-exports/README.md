@@ -1,5 +1,7 @@
 # Explicit default exports and private local declaration exports
 
+<!-- ontology-document: doc-test-qualification-native-default-exports-readme -->
+
 NativeJsEsmPackage accepts an optional finite `entry-exports` vector of module/import/
 export selectors. Explicit names override star conflicts; stars still exclude default,
 deduplicate equal binding origins and suppress distinct ambiguous bindings. An entry

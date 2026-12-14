@@ -1,5 +1,7 @@
 # Native property compound assignment
 
+<!-- ontology-document: doc-test-qualification-native-property-compound-readme -->
+
 `mithril/host-compound-assign` accepts checked `object`, `key`, `value` operands
 and exactly twelve arithmetic, shift and bitwise assignment operators: `+=`,
 `-=`, `*=`, `/=`, `%=`, `**=`, `<<=`, `>>=`, `>>>=`, `&=`, `|=`, `^=`.

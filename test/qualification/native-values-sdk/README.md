@@ -1,5 +1,7 @@
 # Complete util-values SDK qualification
 
+<!-- ontology-document: doc-test-qualification-native-values-sdk-readme -->
+
 Stage 29 preserves the complete original two-file source cycle, seven runtime
 exports, four public types and all nine original declarations. Both actual CLI
 labels compile their own Mithril runtime and declaration modules; execution is

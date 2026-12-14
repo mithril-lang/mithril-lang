@@ -1,5 +1,7 @@
 # Global type declarations and full Schemastery declaration graph
 
+<!-- ontology-document: doc-test-qualification-native-global-declarations-readme -->
+
 NativeJsDeclarations and NativeJsDeclarationModule accept an optional `globals`
 vector of exact `{declarations}` blocks. The supported declarations are aliases,
 interfaces and namespaces. Each ambient declaration is semantically public even

@@ -1,5 +1,7 @@
 # Complete independent Cordis declaration graph
 
+<!-- ontology-document: doc-test-qualification-native-cordis-complete-types-readme -->
+
 The checked Mithril program in `examples/native-js-cordis-complete-type-program.mith`
 contains all nine pinned original Cordis declaration modules: Context, Events,
 Fiber, Logger, Reflect, Registry, Service, Utils and the public index. The complete

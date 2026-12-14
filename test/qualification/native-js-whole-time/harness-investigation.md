@@ -1,5 +1,7 @@
 # Pending System One refactor investigation
 
+<!-- ontology-document: doc-test-qualification-native-js-whole-time-harness-investigation -->
+
 The public UI initiated one Time trial at 2026-10-08T05:20:59.846Z and then
 reported outcome_unknown. Repeated retrieval used the SAME request, never a new
 model attempt. The last saved public observation is trial_in_progress. No terminal

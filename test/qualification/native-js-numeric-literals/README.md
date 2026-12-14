@@ -1,5 +1,7 @@
 # Native source numeric literals
 
+<!-- ontology-document: doc-test-qualification-native-js-numeric-literals-readme -->
+
 A `mithril/literal` with `:datatype "js-value"` accepts a finite scalar JavaScript
 number in Mithril form source. Other fields retain the existing inert form rules;
 the native backend still checks module context, node shape and datatype. No new

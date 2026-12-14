@@ -1,5 +1,7 @@
 # Mithril Dataset Python SDK 0.1.0
 
+<!-- ontology-document: doc-sdk-python-readme -->
+
 Experimental reference-profile SDK. Requires Python 3.10+ and Node.js 24+ on PATH
 (or `MITHRIL_DATASET_NODE`); Zstd requires Node's built-in Zstd functions.
 This SDK materializes the dataset and invokes the packaged Node evaluator.

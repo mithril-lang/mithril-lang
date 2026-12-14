@@ -1,5 +1,7 @@
 # Native JS host module qualification
 
+<!-- ontology-document: doc-test-qualification-native-js-host-readme -->
+
 The checked native-js-module context implements host imports, property access,
 value calls, reference/method calls, native arrays and anonymous native arrow
 closures with array binding patterns. Bodies are emitted from inert Mithril

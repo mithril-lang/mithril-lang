@@ -1,5 +1,7 @@
 # AGENTS.md — mithril-lang/mithril
 
+<!-- ontology-document: doc-agents -->
+
 - Purpose: The Mithril language and reasoner.
 - Owner: Platform Engineering (Jun Kawasaki, @com-junkawasaki).
 - Visibility: public. Do not change it without Jun's GO.

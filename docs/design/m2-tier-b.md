@@ -1,5 +1,7 @@
 # M2 design: Tier B program IR, JS / Python / Rust emitters, differential testing
 
+<!-- ontology-document: doc-docs-design-m2-tier-b -->
+
 **Status: design only. No code changes.** Written 2026-11-26 for review by Jun.
 Builds on PR #180 (M1 Tier A: mith -> IPLD IR -> DAG-CBOR -> CIDv1) and on the
 Organizer reports `mithril-transpiler-design-20261123.md` (here: "the transpiler

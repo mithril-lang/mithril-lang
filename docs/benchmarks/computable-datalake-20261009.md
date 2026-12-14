@@ -5,6 +5,8 @@
 
 # Computable Mithril storage measurements (2026-10-09)
 
+<!-- ontology-document: doc-docs-benchmarks-computable-datalake-20261009 -->
+
 Local reference implementation. Measured at 2026-10-09T06:31:32.650Z; v26.7.0, Apple M4, darwin/arm64; PyArrow 25.0.1.
 
 ## Capacity

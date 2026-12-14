@@ -1,5 +1,7 @@
 # MithrilPress media reconciliation
 
+<!-- ontology-document: doc-docs-operations-mithrilpress-media-reconciliation -->
+
 Use this operator-only procedure when an image upload or removal returns an
 uncertain result. The Worker keeps the media row and its storage reservation
 until the R2 object and D1 state can be reconciled. Do not release the

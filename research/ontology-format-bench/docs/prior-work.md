@@ -1,5 +1,7 @@
 # Ontology-format bench: prior work (Phase 0-A)
 
+<!-- ontology-document: doc-research-ontology-format-bench-docs-prior-work -->
+
 Linear: MITHRIL-2895 (parent MITHRIL-2894). Status: research note, 2026-11-30.
 
 This note summarises the prior work that our ontology-format comparison has to

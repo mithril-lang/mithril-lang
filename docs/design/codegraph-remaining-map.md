@@ -1,5 +1,7 @@
 # Codegraph work map — Amu host boundary
 
+<!-- ontology-document: doc-docs-design-codegraph-remaining-map -->
+
 Updated against the local working tree on 2026-10-08.
 
 Mithril's compiler uses Amu. Compiler self-hosting and a bootstrap fixed point

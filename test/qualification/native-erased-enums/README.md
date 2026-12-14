@@ -1,5 +1,7 @@
 # Erased const enum qualification
 
+<!-- ontology-document: doc-test-qualification-native-erased-enums-readme -->
+
 Checked Mithril declarations express the two pinned original Cordis const enums,
 LoggerLevel and FiberState, with finite numeric or string literal members. Their
 names, const modifiers and members are compared against SHA-256 verified original

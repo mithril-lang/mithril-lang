@@ -1,5 +1,7 @@
 # Specification ownership, versioning and contribution policy
 
+<!-- ontology-document: doc-spec-governance -->
+
 Mithril Dataset is maintained by the Mithril project in this public repository,
 under its Apache-2.0 license. This publication creates no independent standards
 body and claims no endorsement from Apache Arrow or Apache Iceberg.

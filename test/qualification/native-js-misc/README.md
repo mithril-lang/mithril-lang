@@ -1,5 +1,7 @@
 # Native CosmoKit misc and actual System One evaluation
 
+<!-- ontology-document: doc-test-qualification-native-js-misc-readme -->
+
 The operator implementation adds eight generic checked native JS expressions
 and an inert `examples/native-js-misc.mith` module implementing all ten runtime
 exports of the original CosmoKit `misc.ts`. It is part of the separate trusted

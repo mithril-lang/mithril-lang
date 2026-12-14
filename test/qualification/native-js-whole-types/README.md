@@ -1,5 +1,7 @@
 # Whole CosmoKit types runtime and System One evaluation
 
+<!-- ontology-document: doc-test-qualification-native-js-whole-types-readme -->
+
 examples/native-js-types.mith ports the complete executable types.ts runtime into
 checked Mithril native JS forms: is, mutable Binary namespace, four exact aliases,
 clone and deepEqual. It imports actual compiled Mithril misc/volatile functions.

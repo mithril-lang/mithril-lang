@@ -1,5 +1,7 @@
 # Declaration symbol spaces and runtime-owned private modules
 
+<!-- ontology-document: doc-test-qualification-native-declaration-symbol-spaces-readme -->
+
 Declaration program reexport tables admit up to 128 symbols in each TypeScript
 symbol space: types, values, and namespaces. A class or erased const enum is
 charged in every space it occupies. Distinct names across spaces may exceed 128;

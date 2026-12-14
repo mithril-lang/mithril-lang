@@ -1,5 +1,7 @@
 # Checked public native declarations
 
+<!-- ontology-document: doc-test-qualification-native-js-declarations-readme -->
+
 `examples/native-js-cosmokit-declarations.mith` contains the complete original CosmoKit declaration shapes as inert Mithril data: 446 type nodes, 40 runtime values, 11 public type bindings and 49 unique public names (camelize/hyphenate occupy both spaces). The compiler admits exact node shapes, names, generic arity/defaults, namespace visibility, mapped/infer/predicate scopes, the matching genuinely checked runtime package and bounded collections/depth/source. It emits declarations from admitted data. [SCHEMA.md](SCHEMA.md) specifies the profile.
 
 The compiler does not parse or copy original TypeScript source, call TSC or depend on TypeScript. During authoring only, the original declaration AST was structurally converted with TypeScript 6.0.3 into the Mithril data document. This provenance is explicit in [the oracle record](../../fixtures/cosmokit-declarations/provenance.json); original license is [COSMOKIT-LICENSE](../../fixtures/COSMOKIT-LICENSE). Original declarations are immutable test fixtures only.

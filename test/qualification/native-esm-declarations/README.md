@@ -1,5 +1,7 @@
 # Full CosmoKit declarations on checked native ESM
 
+<!-- ontology-document: doc-test-qualification-native-esm-declarations-readme -->
+
 The declaration checker accepts the existing checked NativeJsPackage and actual checked NativeJsEsmPackage formats, with the same package name and exact public runtime namespace requirement. The CLI dispatches the inert runtime document through its owning bounded source read plan and full graph checker. Native ESM still validates dependency/link identities, cycles/reexport origins, exact host grants, source names and all native source scopes before declaration emission. Unknown runtime kinds are refused before module reads. Type AST shape/scope/visibility/arity/budgets and old package semantics are unchanged; there is no raw TypeScript/JavaScript or runtime source delegation.
 
 The full original checked CosmoKit declaration AST (446 type nodes, 49 public names/40 values/11 type bindings including two dual names) is bound to the existing complete seven-module native ESM runtime. Only runtime-source changes; the emitted declaration bytes are identical to the retained old profile. Both actual js/js-browser CLIs emit index.mjs and adjacent index.d.mts. Strict TSC6.0.3 consumers import that actual runtime entry path, resolve its declaration and exercise all ten positive/twelve source-derived negative groups, exact type/value namespace and mutual assignability against original types. All fifteen source-derived runtime groups are also run for each target/profile. The old profile remains independently qualified.

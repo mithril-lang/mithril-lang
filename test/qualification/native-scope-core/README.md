@@ -1,5 +1,7 @@
 # Native Harness Scope runtime
 
+<!-- ontology-document: doc-test-qualification-native-scope-core-readme -->
+
 The complete `packages/core/scope/src/index.ts` and `store.ts` sources from
 `deepseek-ai/deepseek-harness` commit
 `441416c0048aa4281bffe59c1c7b5e13e08a9ec1` are expressed as inert Mithril

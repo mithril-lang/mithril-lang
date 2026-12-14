@@ -1,5 +1,7 @@
 # Data lake formats, catalogs and engines: an engineering comparison
 
+<!-- ontology-document: doc-docs-dataset-catalog-engine-reference -->
+
 Scope: Mithril Dataset publication 0.1, source-checked on 2026-10-11.
 This is an advisory guide, not a conformance specification or a performance
 ranking. External `latest`/`current` documentation links may change; pin exact

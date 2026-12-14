@@ -1,5 +1,7 @@
 # Native private fields and complete util-values runtime
 
+<!-- ontology-document: doc-test-qualification-native-private-fields-readme -->
+
 The native host grammar accepts an optional boolean `private` on class fields,
 methods, getters/setters, property reads/writes, updates, compound/logical
 assignments, method calls (including spread arguments), optional reads and

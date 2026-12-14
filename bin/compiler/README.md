@@ -1,5 +1,7 @@
 # bin/compiler — AOT native compiler CLIs (Item 224 §C.2)
 
+<!-- ontology-document: doc-bin-compiler-readme -->
+
 Node entry points into `packages/runtime/dist/compiler.mjs` (shadow-cljs AOT
 bundle). They replace the `bin/mithril-native-*.cljc` nbb CLIs with identical
 contracts:

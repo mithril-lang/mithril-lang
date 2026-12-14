@@ -1,5 +1,7 @@
 # MithrilPress D1 migration order
 
+<!-- ontology-document: doc-docs-operations-mithrilpress-d1-migrations -->
+
 **Status: source coordination only. No migration in this proposed sequence has
 been applied to a production database.** Current `main` includes migrations
 through `0021_media_reference_guards.sql` (`0019_revision_restore_actions.sql`

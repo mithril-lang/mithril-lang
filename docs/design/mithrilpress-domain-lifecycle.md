@@ -1,5 +1,7 @@
 # MithrilPress domain lifecycle
 
+<!-- ontology-document: doc-docs-design-mithrilpress-domain-lifecycle -->
+
 **Status: custom-hostname onboarding is implemented behind a disabled-by-default
 operator gate. DNS migration planning is owner-guided and does not mutate customer
 DNS or registrar state.** The owner Studio can issue a TXT ownership challenge,

@@ -1,5 +1,7 @@
 # MithrilPress optional migration service: scope and cost worksheet
 
+<!-- ontology-document: doc-docs-operations-mithrilpress-service-cost-worksheet -->
+
 This is an internal proposal template for a separately requested migration or
 content-operations service. It contains no prices, staffing promise, service
 level, or customer offer. Complete it with the owner and Finance before

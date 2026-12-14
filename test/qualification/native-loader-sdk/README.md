@@ -1,5 +1,7 @@
 # Loader runtime checkpoint
 
+<!-- ontology-document: doc-test-qualification-native-loader-sdk-readme -->
+
 `examples/native-js-loader-esm.mith` contains the full eight-file Loader runtime
 from DeepSeek Harness snapshot `441416c0048aa4281bffe59c1c7b5e13e08a9ec1`, linked
 to the complete own Cordis/CosmoKit implementation: 24 native runtime modules,

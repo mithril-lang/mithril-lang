@@ -1,5 +1,7 @@
 # Complete Include source SDK
 
+<!-- ontology-document: doc-test-qualification-native-include-sdk-readme -->
+
 The complete pinned `vendor/include/src/index.ts` body is authored as inert
 Mithril in `examples/native-js-include.mith`. Its actual ESM SDK links 25 own
 Include/Loader/Cordis/CosmoKit runtime modules. Public exports are `Include`,

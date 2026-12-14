@@ -1,5 +1,7 @@
 # MithrilPress Cloudflare credential boundaries
 
+<!-- ontology-document: doc-docs-design-mithrilpress-cloudflare-auth -->
+
 This document records the least-privilege Cloudflare credential model for
 MithrilPress. It does not authorize deployment, enable a feature flag, or grant
 access to any Cloudflare account.

@@ -1,5 +1,7 @@
 # fund.mithril.lib.ieee.hla
 
+<!-- ontology-document: doc-lib-fund-mithril-ieee-hla-readme -->
+
 Independent specification plugin for Mithril JSON RPC v1. Plugin ID `fund.mithril.lib.ieee.hla`.
 
 Operations: hla-exercise.

@@ -1,5 +1,7 @@
 # WordPress migration reviewer profile
 
+<!-- ontology-document: doc-docs-marketing-wordpress-migration-reviewer-profile -->
+
 **Profile state: draft-only.** The Hermes profile exists but is not ready to run:
 it has no bundled skills, mailbox, approved sender, schedule, or outbound action.
 Its gateway is stopped. This document is its human-operated workflow contract.

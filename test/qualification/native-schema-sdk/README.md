@@ -1,5 +1,7 @@
 # Schemastery default value SDK
 
+<!-- ontology-document: doc-test-qualification-native-schema-sdk-readme -->
+
 The new `examples/native-js-schemastery-{esm,program}.mith` entrypoints combine
 full source-authored native Schema with its own seven-module Mithril CosmoKit
 closure and the complete original private/global declaration graph. The original

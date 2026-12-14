@@ -1,5 +1,7 @@
 # Loader config leaves
 
+<!-- ontology-document: doc-test-qualification-native-loader-leaves-readme -->
+
 Complete original `config/utils.ts` and `config/diff.ts` runtime source is
 expressed as Mithril AST and linked with the seven own CosmoKit modules. The
 original dynamic `Function` evaluator is preserved, including context shadowing,

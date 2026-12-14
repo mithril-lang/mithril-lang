@@ -1,5 +1,7 @@
 # Canonical library imports
 
+<!-- ontology-document: doc-docs-design-common-library-imports -->
+
 The repository name, shared library ID and source namespace use
 `fund.mithril.lib.*`. The native plugins provide Python/Hy namespaces, portable
 cljk transport facades, typed Kotoba modules, and Mithril Library graphs.

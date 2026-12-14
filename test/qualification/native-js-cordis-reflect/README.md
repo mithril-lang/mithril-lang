@@ -1,5 +1,7 @@
 # Complete Cordis reflect runtime source
 
+<!-- ontology-document: doc-test-qualification-native-js-cordis-reflect-readme -->
+
 [Checked Mithril source](../../../examples/native-js-cordis-reflect.mith) ports the complete pinned reflect runtime: private error enhancement/property classification, ReflectService fields and constructor, static Proxy handler, get/_getImpl/set/provide/notify/accessor/mixin/trace/bind. It receives genuinely compiled complete CosmoKit and Cordis utils dependencies. No reference source or TypeScript compiler is delegated to by the candidate compiler.
 
 HostLogicalAssign admits exactly object/key/value/operator with ??=, &&= or ||= and emits the actual native property logical assignment. Object and key expressions evaluate once, RHS short-circuits, and strict setter failures are retained. Native key coercion follows the runtime's own get/put behavior; coercion is not forced to occur once. Six malformed operator/shape/scope refusals and sixty paired native-reference groups cover values, throwing evaluation stages, symbol coercion and read-only properties.

@@ -1,5 +1,7 @@
 # Language site cutover to lang.mithril.fund
 
+<!-- ontology-document: doc-docs-operations-lang-mithril-fund-cutover -->
+
 Status: **prepared, not executed.** This document is the executable checklist.
 It is written for a maintainer with repository admin, GitHub Pages management
 and Cloudflare DNS access. Nothing here has run against production.

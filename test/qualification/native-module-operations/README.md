@@ -1,5 +1,7 @@
 # Native module operations
 
+<!-- ontology-document: doc-test-qualification-native-module-operations-readme -->
+
 `mithril/host-import-meta` has no operands and emits genuine `import.meta`.
 `mithril/host-dynamic-import` requires a checked `source` expression and optionally
 accepts one checked `options` expression. It emits `import(source[, options])`

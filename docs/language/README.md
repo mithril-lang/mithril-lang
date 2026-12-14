@@ -1,5 +1,7 @@
 # Mithril language reference
 
+<!-- ontology-document: doc-docs-language-readme -->
+
 This is the public-facing reference for Mithril source syntax and execution
 architecture. It is a living draft and follows the implementation on the
 repository's default branch. Mithril Form is its own source representation;

@@ -1,5 +1,7 @@
 # Archive (Item 224 §B)
 
+<!-- ontology-document: doc-docs-archive-readme -->
+
 Nothing has been moved into this directory yet. This note records the intended
 §B end-state and the CURRENT status of each reference:
 

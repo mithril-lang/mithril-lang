@@ -1,5 +1,7 @@
 # Native index signatures
 
+<!-- ontology-document: doc-test-qualification-native-index-signatures-readme -->
+
 Inert interface and object members can declare string, number or symbol index
 signatures using `kind: "index-signature"`, a parameter `name`, a keyword `key`,
 boolean `readonly` and value `datatype`. The compiler emits the corresponding

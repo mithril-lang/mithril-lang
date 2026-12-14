@@ -1,5 +1,7 @@
 # Native function kinds and original constructor classification
 
+<!-- ontology-document: doc-test-qualification-native-js-function-kinds-readme -->
+
 NativeFunction now accepts optional exact boolean async/generator fields, alongside its existing name/params/rest/body. No flag means a normal function; generator produces function*, async produces async function, both produce async function*. False flags retain ordinary function artifact bytes. These are real current-realm JavaScript functions and coroutine objects, with native prototype/constructor identity, descriptors, nonconstructibility, own this/arguments/new.target, defaults/rest, deferred generator bodies and native return/Promise assimilation. No source string/eval, surrogate iterator or GeneratorFunction constructor grant is added.
 
 This adds native function **creation and return-body semantics**, including the complete source constructor probes below. Explicit yield/await expression nodes and suspension control-flow lowering are not implemented and are refused. Their eventual downstream source use remains a separate required gate; this qualification is not a claim of complete coroutine syntax or async method support.

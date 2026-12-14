@@ -1,5 +1,7 @@
 # Core native call and loop prerequisites
 
+<!-- ontology-document: doc-test-qualification-native-js-core-prerequisites-readme -->
+
 [Checked source controls](../../../examples/native-js-core-prerequisites.mith) remove source syntax blockers observed in the complete original Events/Fiber program emit: value spread invocation, optional value invocation, post-test loops and void. Seventeen exports exercise normal, async, generator and async-generator source contexts plus explicitly adapted Fiber getter/disposal bodies. This is syntax qualification, not a replacement core implementation.
 
 HostInvokeItems(function,items) and HostOptionalInvokeItems(function,items) accept at most sixty-four exact value/spread entries. HostOptionalInvoke(function,args) accepts the existing bounded ordinary argument vector. All emit actual native value calls: comma callee syntax prevents a property getter from accidentally supplying its object as the receiver. Optional value calls use `?.()` and skip argument/spread effects only for null/undefined; other falsy/noncallable values retain native failures after argument evaluation. HostOptionalMethod remains receiver-optional; it does not mean optional invocation of a property's value. There is no Reflect.apply/helper substitute, eager iterator materialization or callable precheck.

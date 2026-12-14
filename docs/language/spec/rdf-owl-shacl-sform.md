@@ -1,5 +1,7 @@
 # RDF, OWL 2, SHACL and SPARQL as S-form
 
+<!-- ontology-document: doc-docs-language-spec-rdf-owl-shacl-sform -->
+
 Status: normative v1 draft · 2026-11-26 · decisions **D2** (quad list +
 RDFC-1.0, OWL 2 Functional-Style, SHACL and SPARQL as algebra S-forms), building
 on **D1** (sform-canonical.md).

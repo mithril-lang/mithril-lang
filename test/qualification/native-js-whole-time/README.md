@@ -1,5 +1,7 @@
 # Complete CosmoKit Time runtime and System One evaluation
 
+<!-- ontology-document: doc-test-qualification-native-js-whole-time-readme -->
+
 The editable target is examples/native-js-time.mith, all nine normal functions
 and six namespace constants with Date/Math/RegExp/parseFloat grants. Source uses
 checked native Mithril forms, with no embedded JavaScript or TypeScript delegation.

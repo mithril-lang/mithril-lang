@@ -1,5 +1,7 @@
 # Complete Cordis core source in native ESM
 
+<!-- ontology-document: doc-test-qualification-native-core-readme -->
+
 The four complete program runtime modules context/events/fiber/registry are independently authored as checked Mithril forms, linked with the complete compiled CosmoKit/utils/logger/reflect dependencies. The package contains 14 real native ESM modules and exports the original four-module core's nine values. Class fields/static branding, constructors, getters/methods, Inject namespace/decorator/resolve, full event modes and Fiber config/effect/state/epoch/load/unload/update/restart code are present. This is the core subgraph, not the final service/index public barrel or full Harness.
 
 Authoring used the pinned original program AST as an operator-side inventory; emitted source/compiler/runtime do not invoke TypeScript, evaluate raw JS, import the original graph or weaken existing admission budgets. Source loop bindings that shadow parameters/locals are alpha-renamed with references in their exact scope; literal property keys and function/class names remain original. Optional catch without a source binding receives an unused fresh checked binding. Existing native statement/coroutine/continuous-chain/namespace/parameter machinery is used without compiler changes.

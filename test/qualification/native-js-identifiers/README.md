@@ -1,5 +1,7 @@
 # Literal ECMAScript identifiers
 
+<!-- ontology-document: doc-test-qualification-native-js-identifiers-readme -->
+
 Stage 36 admits literal dollar and Unicode identifiers in native runtime bindings,
 package exports and declarations. The same checked grammar uses ECMAScript
 ID_Start/ID_Continue with dollar, underscore and permitted join continuations.

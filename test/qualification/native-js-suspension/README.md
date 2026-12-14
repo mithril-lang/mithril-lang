@@ -1,5 +1,7 @@
 # Native suspension prerequisite for Cordis reflect
 
+<!-- ontology-document: doc-test-qualification-native-js-suspension-readme -->
+
 The checked inert AST adds `HostAwait` (`mithril/host-await`), `HostYield`
 (`mithril/host-yield`, optional boolean `delegate` for yield*) and optional boolean
 `async` on NativeLambda, `async`/`generator` on class methods. Output uses actual

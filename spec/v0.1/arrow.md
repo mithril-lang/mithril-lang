@@ -1,5 +1,7 @@
 # Arrow and Parquet interchange profile 0.1
 
+<!-- ontology-document: doc-spec-v0-1-arrow -->
+
 Status: implemented experimental profile `mithril.arrow-quads/reference-v1`.
 This is a Mithril projection using Arrow types, not a registered Arrow extension
 or a zero-copy reader for compressed/model-generated data.

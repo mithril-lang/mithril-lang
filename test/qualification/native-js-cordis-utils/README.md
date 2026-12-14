@@ -1,5 +1,7 @@
 # Complete Cordis utils runtime source
 
+<!-- ontology-document: doc-test-qualification-native-js-cordis-utils-readme -->
+
 [The Mithril module](../../../examples/native-js-cordis-utils.mith) expresses the complete runtime content of pinned `vendor/cordis/src/utils.ts`: 11 exports, 17 shared Symbol.for values, DisposableList, constructor probes, prototype/descriptor walking, property overlays, traceable service/context proxies, callable services and error composition. All private helpers remain private. It uses checked native AST; the runtime compiler neither reads original TypeScript nor executes source strings or a substitute helper implementation.
 
 `Let` bindings now accept an optional exact boolean `recursive`. When true, only that binding is available in its own initializer, with its declared mutability. Lowering allocates its fresh identifier before lowering the initializer and emits real const/let initialization. Reads or assignments before initialization throw native ReferenceError. Forward references to later bindings and writes through immutable bindings remain refused. Default/false paths preserve the prior symbol allocation order. This supplies the actual self-capture used by createTraceable's proxy and createCallable's anonymous function without changing their architectures.

@@ -1,5 +1,7 @@
 # Native ESM namespace imports
 
+<!-- ontology-document: doc-test-qualification-native-esm-namespaces-readme -->
+
 ESM links may select `:export "*"` to emit a real `import * as local from
 specifier`. Source modules retain the ordered dependency list and exact host
 capability contract. Named and namespace imports may share one dependency;

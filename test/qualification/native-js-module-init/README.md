@@ -1,5 +1,7 @@
 # Native module initialization function availability
 
+<!-- ontology-document: doc-test-qualification-native-js-module-init-readme -->
+
 Full CosmoKit time.ts registers normal functions onto Time in source order before
 later regex initialization. Inherited setters can execute registered functions,
 observe earlier module variables, or see native TDZ of later variables. Deferring

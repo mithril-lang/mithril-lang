@@ -1,5 +1,7 @@
 # Output targets
 
+<!-- ontology-document: doc-docs-language-spec-targets -->
+
 Status: normative v1 draft · 2026-11-26 · decisions **D6** (HTML emitter in
 M1), **D7** (readable per-language source only; no Wasm + bindings), **D8**
 (Tier A data = M1, Tier B program = M2), **D9** (Rust uses borrow-elaboration),

@@ -1,5 +1,7 @@
 # Original Cordis public declaration oracle
 
+<!-- ontology-document: doc-test-qualification-cordis-original-types-readme -->
+
 Full Cordis public typing needs a declaration graph with class identity, module augmentation and compile-time-only exports. The prior Spread<T> alias control deliberately covered only a tuple prerequisite. This baseline fixes the original nine-module declaration output before extending the Mithril type language.
 
 The nine declarations in `test/fixtures/cordis-declarations/program/` are unmodified TypeScript 6.0.3 declaration-only outputs from `deepseek-ai/deepseek-harness` commit `441416c0048aa4281bffe59c1c7b5e13e08a9ec1`, `vendor/cordis/src`. They retain relative `.ts` imports, module augmentations, private/protected class members, `out` variance, abstract service, polymorphic `this`, unique symbols, merged declarations, overloads and const enums. Original MIT licensing is in the fixture's LICENSE. The type-only standard-schema dependency is pinned to spec 1.1.0 with its own license and integrity metadata; CosmoKit uses the already pinned complete original declaration fixture.

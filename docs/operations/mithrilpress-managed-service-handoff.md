@@ -1,5 +1,7 @@
 # MithrilPress managed migration handoff packet
 
+<!-- ontology-document: doc-docs-operations-mithrilpress-managed-service-handoff -->
+
 Use this packet only after a site owner requests a migration assessment or
 accepts a separately described migration/content-operations service. The
 MithrilPress product and hosting remain free to site owners. Any optional human

@@ -1,5 +1,7 @@
 # Let/Sequence bootstrap qualification
 
+<!-- ontology-document: doc-test-qualification-module-bindings-readme -->
+
 Operator-authored source. Baseline Mithril main1766253653a210b6c95f16c0941a3acb3f9f9890.
 The actual baseline image's three product source hashes match Git blobs. Six new
 feature tests on that baseline fail3 assertions/error4 (13 assertions reached).

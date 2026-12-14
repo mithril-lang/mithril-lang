@@ -1,5 +1,7 @@
 # Explicit runtime-only exports and original YAML named types
 
+<!-- ontology-document: doc-test-qualification-native-runtime-only-declarations-readme -->
+
 Single declaration documents and declaration modules accept optional
 `runtime-only-exports`, a vector of at most 128 distinct export identifiers.
 Typed value exports and explicitly listed runtime-only values must be disjoint,

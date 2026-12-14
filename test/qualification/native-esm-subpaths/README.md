@@ -1,5 +1,7 @@
 # Independent native ESM subpaths
 
+<!-- ontology-document: doc-test-qualification-native-esm-subpaths-readme -->
+
 Stage 37 qualifies explicit independent public entry roots in a separate v2
 native ESM manifest. Root exports and root module initialization remain those
 of the original index. Subpath modules and their real dependency closure must

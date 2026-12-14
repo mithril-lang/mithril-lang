@@ -1,5 +1,7 @@
 # Data lake and Iceberg integration contract 0.1
 
+<!-- ontology-document: doc-spec-v0-1-lake -->
+
 Status: **proposed; no catalog connector is implemented in this release**.
 This contract guides implementation and prevents accidental interoperability
 claims. It is not an Iceberg table specification amendment.

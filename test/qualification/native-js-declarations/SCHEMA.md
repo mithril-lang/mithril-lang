@@ -1,5 +1,7 @@
 # Native declaration AST admission contract
 
+<!-- ontology-document: doc-test-qualification-native-js-declarations-schema -->
+
 Root `mithril/native-js-declarations` parses to exact string keys `@context`, `@type`, `name`, `runtime-source`, `ambient-types`, `ambient-values`, `declarations`; context `https://mithril.fund/context/native-js-declarations/v1`, type `NativeJsDeclarations`. `rdf/node` supplies nested data. The AST data field is **datatype**, because Form's `:type` means `@type`. Every node has exact fields; raw JavaScript/TypeScript, unknown operations and extra fields are refused.
 
 Compiler public APIs: `parse-text(text)` (source budget then Form parse), `runtime-basename(text)` (bounded local read plan), `check-document(doc,checked-runtime)`, `check-text(text,checked-runtime)`. Runtime is a real `mithril.native-package/check-text` record with format `:mithril.native-package/checked-v1`, `:name`, `:exports` entries `{:name name :module module}`. Declaration name must match. Runtime source is local `[A-Za-z0-9][A-Za-z0-9_-]*\.mith`, no path/URI.

@@ -1,5 +1,7 @@
 # Graph viewer contribution policy
 
+<!-- ontology-document: doc-lib-fund-mithril-graph-viewer-agents -->
+
 Follow https://github.com/mithril-lang/.github/blob/main/LANGUAGE_POLICY.md.
 English is the default for all system UI and accessible names. Japanese is an
 explicit locale option. Preserve supplied node labels and execution records.

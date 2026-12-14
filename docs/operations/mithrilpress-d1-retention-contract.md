@@ -1,5 +1,7 @@
 # MithrilPress D1 retention and erasure contract
 
+<!-- ontology-document: doc-docs-operations-mithrilpress-d1-retention-contract -->
+
 **Status: proposed operator and product contract; not evidence of a deployed
 MithrilPress database.** As of 2026-10-24, the selected `fund-mithril` account
 has no MithrilPress D1 database. Verify the actual database, storage version,

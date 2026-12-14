@@ -1,5 +1,7 @@
 # Reference-v1 conformance vectors
 
+<!-- ontology-document: doc-spec-v0-1-vectors-readme -->
+
 `*.bundle.json` are frozen reader fixtures; `*.dataset.json` are normalized expected
 envelopes. Compression bytes are not required to match across writer libraries.
 Readers MUST reconstruct the expected envelopes and reject corrupted digests,
