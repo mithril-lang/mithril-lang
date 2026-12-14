@@ -5,6 +5,8 @@ Reproduction of that original experiment requires those experimental sources;
 published SDK conformance/Quickstart checks are independently runnable.</p>
 </blockquote>
 <h1>Computable Mithril storage measurements (2026-10-09)</h1>
+<!-- ontology-document: doc-docs-benchmarks-computable-datalake-20261009 -->
+
 <p>Local reference implementation. Measured at 2026-10-09T06:31:32.650Z; v26.7.0, Apple M4, darwin/arm64; PyArrow 25.0.1.</p>
 <h2>Capacity</h2>
 <p>All capacities are KiB (1,024 bytes). Zstd level 6. The Mithril baseline uses the smaller compressed result of the source serializer and existing native RDF Form writer. Selected segments include the JSON manifest, integrity hashes and base64 payload overhead. Parquet is a lossless <strong>RDF string-term quad table</strong>, including an empty-graph sidecar, not a domain-specific wide table. Positive reduction means smaller than whole-source Mithril+Zstd; negative means larger.</p>
