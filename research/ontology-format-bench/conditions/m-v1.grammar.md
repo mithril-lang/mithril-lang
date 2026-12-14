@@ -1,5 +1,3 @@
-<!-- ontology-document: doc-research-ontology-format-bench-conditions-m-v1-grammar -->
-
 **Document.** One form `(mithril/ontology :id "<O>" :profile ["https://www.w3.org/TR/rdf11-concepts/" "https://www.w3.org/TR/owl2-profiles/#OWL_2_RL" "https://www.w3.org/TR/shacl/"] :graph [node …])`.
 **Names.** Full IRI strings `"https://…#A"`, no prefixes. Fields: `:rdfs/sub-class-of`, `:rdfs/domain`, `:rdfs/range`, `:owl/equivalent-class`.
 **Axioms.** Tagged nodes: `(owl/class :id "…#A" :rdfs/sub-class-of "…#B")`, `(owl/object-property :id "…#p" :rdfs/domain "…#A")`, `(owl/named-individual :id "…#i" :rdf/type ["…#A"])`.

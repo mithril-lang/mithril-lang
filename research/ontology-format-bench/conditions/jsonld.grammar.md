@@ -1,5 +1,3 @@
-<!-- ontology-document: doc-research-ontology-format-bench-conditions-jsonld-grammar -->
-
 **Document.** JSON-LD 1.1: `{"@context": {…}, "@graph": [node, …]}` (inline context only). Ontology header: `{"@id": "<O>", "@type": "owl:Ontology"}`.
 **Names.** The context maps prefixes: `"ex": "https://…#"`, then `"ex:A"` is an IRI. `@type` is rdf:type.
 **Axioms.** The OWL 2 RDF mapping, one node per subject: `{"@id": "ex:A", "@type": "owl:Class", "rdfs:subClassOf": {"@id": "ex:B"}}`, `{"@id": "ex:i", "@type": "ex:A", "ex:p": {"@id": "ex:j"}}`. IRI values need `{"@id": …}`; arrays give several values.
