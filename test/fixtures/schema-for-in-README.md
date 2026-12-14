@@ -1,7 +1,5 @@
 # Native enumeration and original Schema loop qualification
 
-<!-- ontology-document: doc-test-fixtures-schema-for-in-readme -->
-
 `HostForIn` takes exact `object`, `binding`, `body`, and `result` fields. It emits
 native `for (const binding in object)` in both expression wrappers and direct
 source statement bodies. It preserves inherited enumerable keys, native ordering,

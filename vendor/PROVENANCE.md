@@ -1,7 +1,5 @@
 # vendor/ — pinned snapshots (no kotoba-lang dependency)
 
-<!-- ontology-document: doc-vendor-provenance -->
-
 This directory is a **pinned source snapshot** of code that was previously resolved at build
 time from `https://github.com/kotoba-lang/<repo>.git`. Those repositories no longer exist:
 kotoba-lang consolidated everything into the `kotoba-lang/kotoba-lang` monorepo, so every

@@ -129,7 +129,7 @@ function writeRegistry(records) {
 }
 
 const trackedMd = () => execFileSync("git", ["-C", ROOT, "ls-files", "*.md"], { encoding: "utf8" }).split("\n").filter(Boolean);
-const exempt = (path) => path.endsWith(".generated.md");
+const exempt = (path) => path.endsWith(".generated.md") || path.includes("test/fixtures/") || path.startsWith("vendor/");
 
 async function generate() {
   const records = await loadRecords();

@@ -1,7 +1,5 @@
 # Checked native switch qualification
 
-<!-- ontology-document: doc-test-fixtures-schema-switch-readme -->
-
 `HostSwitch` has exact fields `value`, `clauses`, and `result`. Each clause has
 `test` and `statements`, or `default: true` and `statements`. There may be one
 default, in any position. A statement is exactly `expression`, or `binding` with

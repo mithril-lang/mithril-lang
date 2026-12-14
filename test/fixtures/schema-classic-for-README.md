@@ -1,7 +1,5 @@
 # Native classic for and local update qualification
 
-<!-- ontology-document: doc-test-fixtures-schema-classic-for-readme -->
-
 `HostFor` has exact fields initializer/condition/update/body/result. Null initializer,
 condition or update represents the omitted header component. Otherwise initializer
 is exactly an expression record or a nonempty bindings vector. Bindings have name,
